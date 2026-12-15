@@ -1,0 +1,31 @@
+name: tenet_audio
+description: >-
+  Flutter BGM + SFX runtime (flutter_soloud). Ships FluidR3 instrument
+  samples; BGM scores live in the game. Depend on this package and call
+  TenetAudio / TenetAudioHost.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.41.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_soloud: ^5.6.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  assets:
+    - assets/audio/chime/
+    - assets/audio/drum/
+    - assets/audio/piano/
+    - assets/audio/pipa/
+    - assets/audio/wood/
+    - assets/audio/zheng/
